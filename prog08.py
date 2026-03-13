@@ -1,0 +1,1 @@
+#Fazer um algoritmo que exiba o próximo múltiplo de 5 com base em qualquer numero inteiro digitado
